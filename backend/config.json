@@ -1,0 +1,9 @@
+{
+  "name": "EduSphere",
+  "actionType": "payment",
+  "statuses": [
+    "Due",
+    "Paid"
+  ],
+  "statusDone": "Paid"
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "STD-01",
+    "title": "Sample Learner A",
+    "subtitle": "Grade 7 \u00b7 Attendance 92%",
+    "status": "Due",
+    "value": 1200,
+    "detail": "Fictional record. Monthly fee balance."
+  },
+  {
+    "id": "STD-02",
+    "title": "Sample Learner B",
+    "subtitle": "Grade 8 \u00b7 Attendance 98%",
+    "status": "Paid",
+    "value": 0,
+    "detail": "Fictional record. Fee paid."
+  },
+  {
+    "id": "STD-03",
+    "title": "Sample Learner C",
+    "subtitle": "Grade 6 \u00b7 Attendance 86%",
+    "status": "Due",
+    "value": 800,
+    "detail": "Fictional record. Monthly fee balance."
+  },
+  {
+    "id": "STD-04",
+    "title": "Sample Learner D",
+    "subtitle": "Grade 7 \u00b7 Attendance 95%",
+    "status": "Due",
+    "value": 1000,
+    "detail": "Fictional record. Monthly fee balance."
+  }
+]
